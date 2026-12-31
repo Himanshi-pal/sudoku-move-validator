@@ -2,6 +2,10 @@
 
 An interactive 4×4 Sudoku validator built with Streamlit. It models Sudoku rules as propositional logic, converts them into conjunctive normal form (CNF), and checks whether the entered digits create a logical contradiction.
 
+## Try it
+
+**[Open the deployed Sudoku Move Validator](https://sudoku-move-validator.streamlit.app/)**
+
 ## What it checks
 
 - Each filled cell contains a digit from 1 to 4.
