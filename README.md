@@ -2,7 +2,7 @@
 
 **A small Sudoku puzzle, expressed as propositional logic.**
 
-## 🎮 Live demo
+## Live demo
 
 [![Open the live app](https://img.shields.io/badge/Try%20the%20app-808080?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
@@ -10,7 +10,7 @@
 |:---:|:---:|:---:|
 | **4 × 4** | **64** | **400** |
 
-## 🔎 What it checks
+## What it checks
 
 Enter digits **1–4** in the grid and run validation. Blank cells are allowed.
 
@@ -21,7 +21,7 @@ Enter digits **1–4** in the grid and run validation. Blank cells are allowed.
 
 A **Consistent** result means no contradiction was found among the digits you entered. It does not prove that the puzzle can be completed or has a unique solution. The app checks the generated clauses directly in Python; it does not use an external SAT solver or solve the puzzle.
 
-## 🧠 How the logic works
+## How the logic works
 
 Each possible digit in each cell is represented by a Boolean proposition, `P(row, column, digit)`. For a 4×4 grid, that gives **64 propositional atoms**.
 
@@ -29,7 +29,7 @@ The app generates **400 CNF clauses** for cell completeness and uniqueness, row 
 
 When a digit is entered, its proposition is set to true and the other digit propositions for that cell are set to false. The evaluator scans the clauses and reports a contradiction if an entered assignment violates a constraint.
 
-## 💻 Run locally
+## Run locally
 
 You’ll need Python and pip.
 
@@ -53,13 +53,13 @@ streamlit run app.py
 
 Streamlit will print a local URL to open in your browser.
 
-## 🛠️ Tech
+## Tech
 
 - Python 3
 - Streamlit
 - Propositional logic and CNF
 
-## 📁 Project files
+## Project files
 
 - `app.py` — Streamlit interface, CNF generation, and validation logic
 - `requirements.txt` — Python dependency
