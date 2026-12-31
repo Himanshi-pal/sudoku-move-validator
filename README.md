@@ -4,20 +4,13 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-Open%20app-FF4B4B?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
-[![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
-
-> Enter a move, run the check, and see whether it fits the rules.
-
 | 🧩 Grid | 🧠 Propositions | 📜 CNF clauses |
 |:---:|:---:|:---:|
 | **4 × 4** | **64** | **400** |
 
-## 🎮 Try the app
-
-Open the [live Sudoku Move Validator](https://sudoku-move-validator.streamlit.app/) and enter digits **1–4** in the grid. Leave cells blank to check a partial board, then click **Run Propositional Logic Validation**.
-
 ## 🔎 What it checks
+
+Enter digits **1–4** in the grid and run validation. Blank cells are allowed.
 
 - No repeated digit in a row
 - No repeated digit in a column
@@ -60,9 +53,8 @@ Streamlit will print a local URL to open in your browser.
 
 ## 🛠️ Tech
 
-- Python 3
-- Streamlit
-- Propositional logic and CNF
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ## 📁 Project files
 
