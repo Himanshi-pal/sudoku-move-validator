@@ -2,7 +2,7 @@
 
 **A small Sudoku puzzle, expressed as propositional logic.**
 
-## 🎮 Try the app
+## 🎮 Live demo
 
 [![Open the live app](https://img.shields.io/badge/Try%20the%20app-808080?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
