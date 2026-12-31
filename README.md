@@ -6,7 +6,7 @@
 
 [![Open the live app](https://img.shields.io/badge/Try%20the%20app-808080?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
-| 🧩 Grid | 🧠 Propositions | 📜 CNF clauses |
+| Grid size | Boolean variables | CNF clauses |
 |:---:|:---:|:---:|
 | **4 × 4** | **64** | **400** |
 
