@@ -2,7 +2,9 @@
 
 **A small Sudoku puzzle, expressed as propositional logic.**
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20app-FF4B4B?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
+## 🎮 Try the app
+
+[![Open the live app](https://img.shields.io/badge/Live%20demo-Open%20app-FF4B4B?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
 | 🧩 Grid | 🧠 Propositions | 📜 CNF clauses |
 |:---:|:---:|:---:|
@@ -53,7 +55,7 @@ Streamlit will print a local URL to open in your browser.
 
 ## 🛠️ Tech
 
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ## 📁 Project files
