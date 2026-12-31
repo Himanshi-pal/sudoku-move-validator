@@ -2,7 +2,7 @@
 
 **A small Sudoku puzzle, expressed as propositional logic.**
 
-[![Open the live app](https://img.shields.io/badge/▶%20PLAY%20THE%20PUZZLE-Launch%20Streamlit-FF4B4B?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20app-FF4B4B?style=for-the-badge)](https://sudoku-move-validator.streamlit.app/)
 
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
@@ -25,16 +25,6 @@ Open the [live Sudoku Move Validator](https://sudoku-move-validator.streamlit.ap
 - Only one digit in each filled cell
 
 A **Consistent** result means no contradiction was found among the digits you entered. It does not prove that the puzzle can be completed or has a unique solution. The app checks the generated clauses directly in Python; it does not use an external SAT solver or solve the puzzle.
-
-## 🧩 Example board
-
-Here’s one valid completed 4×4 board:
-
-| 1 | 2 | 3 | 4 |
-|:--:|:--:|:--:|:--:|
-| 3 | 4 | 1 | 2 |
-| 2 | 1 | 4 | 3 |
-| 4 | 3 | 2 | 1 |
 
 ## 🧠 How the logic works
 
