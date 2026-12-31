@@ -1,6 +1,6 @@
 # Sudoku Move Validator
 
-An interactive 4×4 Sudoku validator built with Streamlit. It models Sudoku rules as propositional logic, converts them into conjunctive normal form (CNF), and checks whether the entered digits create a logical contradiction.
+An interactive 4×4 Sudoku validator built with Python and Streamlit. The project models Sudoku rules with propositional logic, expresses them as conjunctive normal form (CNF), and checks entered digits for rule conflicts.
 
 ## Try it
 
@@ -8,12 +8,20 @@ An interactive 4×4 Sudoku validator built with Streamlit. It models Sudoku rule
 
 ## What it checks
 
-- Each filled cell contains a digit from 1 to 4.
-- A digit does not repeat in a row or column.
-- A digit does not repeat in a 2×2 subgrid.
-- Blank cells are allowed, so you can check a partially completed puzzle.
+Enter digits 1–4 in the grid and run validation. The app checks that:
 
-The app reports whether the current board is **consistent** with these constraints. It does not solve the puzzle or check whether it has a unique solution.
+- A digit is not repeated in a row.
+- A digit is not repeated in a column.
+- A digit is not repeated in a 2×2 subgrid.
+- Each filled cell has only one digit.
+
+Blank cells are allowed, so you can validate a partially filled grid. A **Consistent** result means no contradiction was found among the entered values. It does not prove that the puzzle can be completed or has a unique solution. The app checks the generated clauses directly in Python; it does not use an external SAT solver or solve the puzzle.
+
+## Logic model
+
+Each possible digit in each cell is represented by a Boolean proposition, `P(row, column, digit)`. For a 4×4 grid, this gives **64 propositional atoms**. The app generates **400 CNF clauses** covering cell completeness and uniqueness, row uniqueness, column uniqueness, and 2×2 subgrid uniqueness. Pairwise exclusions use negative literals, following De Morgan’s law.
+
+When you enter a digit, the corresponding proposition is set to true and the other digit propositions for that cell are set to false. The evaluator scans the clauses and reports a contradiction when an entered assignment violates a constraint.
 
 ## Run locally
 
@@ -39,17 +47,13 @@ streamlit run app.py
 
 Streamlit will print a local URL to open in your browser.
 
-## How the logic works
-
-The grid has 64 propositional atoms, one for each possible digit in each of the 16 cells: `P(row, column, digit)`. The app generates CNF clauses for cell completeness and uniqueness, row and column uniqueness, and 2×2 subgrid uniqueness. When you validate the board, the entered digits become a partial truth assignment; the clauses are checked for contradictions.
-
 ## Tech
 
-- Python
+- Python 3
 - Streamlit
 - Propositional logic and CNF
 
 ## Project files
 
-- `app.py` — Streamlit interface and validation logic
+- `app.py` — Streamlit interface, CNF generation, and validation logic
 - `requirements.txt` — Python dependency
